@@ -19,7 +19,7 @@ task.spawn(function()
     if ok then WindUILib = lib end
     windUIReady = true
 end)
-pcall(function() if setfpscap then setfpscap(240) end end) -- ปลดล็อก FPS (บางเครื่อง/มือถือจะถูกจำกัดที่ 60 เอง)
+pcall(function() if setfpscap then setfpscap(120) end บางเครื่องction) -- ปลดล็อก FPS (บางเครื่อง/มือถือจะถูกจำกัดที่ 60 เอง)
 local Players = game:GetService("Players")
 
 --==================================================
